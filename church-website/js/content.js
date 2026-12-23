@@ -43,7 +43,7 @@ const defaults = {
     message: "You are welcome to God of Ninth Hour Assembly.\n\nWhether you have worshipped with us for years or are only now thinking about your first visit, this is a house of prayer and you have a place in it. Come with your thanksgiving. Come with your burdens. Come expecting to meet with God.\n\nIf you need someone to pray with you, please reach out to us.",
   },
   contact: {
-    whatsapp: "08038089656", // for example "0803 123 4567"
+    whatsapp: "08038089565", // for example "0803 123 4567"
     whatsappMessage: "Good day. I would like to know more about God of Ninth Hour Assembly.",
     facebookName: "Faleye Olusegun",
     facebookUrl: "",
