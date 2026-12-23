@@ -49,7 +49,7 @@ const defaults = {
     facebookUrl: "",
     phone: "08038089565",
     email: "",
-    mapQuery: "2 Ifelodun Street, off Adetola, Ijaye, Lagos, Nigeria",
+    mapQuery: "6.6725325, 3.3304134",
   },
   giving: { enabled: false, bankName: "", accountName: "", accountNumber: "", instructions: "" },
 };
